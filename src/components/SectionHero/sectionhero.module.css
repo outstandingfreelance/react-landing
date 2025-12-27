@@ -1,0 +1,27 @@
+@media (min-width: 320px) and (max-width: 767.98px) {
+    .section {
+        padding: 80px 16px;
+        min-height: 813px;
+        background-image: url('/src//assets/img/hero.svg');
+        background-size: cover;
+        background-position: center;
+        background-color: var(--secondary-500);
+        background-blend-mode: overlay;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+    }
+}
+
+
+
+
+.section {
+    background-color: var(--secondary-500);
+}
+
+.section * {
+    color: var(--custom-white);
+    box-sizing: border-box;
+}

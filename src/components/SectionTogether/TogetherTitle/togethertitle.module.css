@@ -1,0 +1,11 @@
+@media (min-width: 320px) and (max-width: 767.98px) {
+    .title {
+        font-weight: 700;
+        font-size: 36px;
+        line-height: 167%;
+        margin-bottom: 24px;
+    }
+}
+
+.title {
+}

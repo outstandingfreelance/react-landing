@@ -1,0 +1,50 @@
+@media (min-width: 320px) and (max-width: 767.98px) {
+    .nav {
+        flex-direction: column;
+        align-items: center;
+    }       
+
+.nav-list:not(:last-child){
+    margin-bottom: 80px;
+}
+
+.nav-item{
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 30px;
+}
+
+.nav-item:not(:last-child){
+margin-bottom: 15px;
+}
+
+.list-title{
+    font-weight: 700;
+font-size: 18px;
+line-height: 22px;
+        margin-bottom: 15px;
+    }
+
+    .nav-container{
+        margin-bottom: 80px;
+    }
+}
+.nav {
+    
+}
+
+
+.nav-list{
+
+}
+
+.nav-item:active,
+.nav-item:focus,
+.nav-item:hover{
+    transition: var(--transition);
+    color: var(--custom-yellow);
+}
+
+.list-title{
+    
+}

@@ -1,0 +1,12 @@
+@media (min-width: 320px) and (max-width: 767.98px) {
+
+    .list {
+        box-shadow: 15px 10px 50px 0 rgba(0, 0, 0, 0.1);
+        border-radius: 10px;
+
+    }
+
+    .slide {
+        border-radius: 10px;
+    }
+}

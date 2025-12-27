@@ -1,0 +1,170 @@
+{
+    "header": {
+        "nav": {
+            "products": "Producta",
+            "solutions": "Solutiones",
+            "resources": "Recursos",
+            "pricing": "Pretia",
+            "login": "Intrare",
+            "tryFree": "Tenta Whitepace gratis →"
+        }
+    },
+    "sectionHero": {
+        "title": "Age plus cum Whitespace!",
+        "desc": "Software administrationis quod permittit turmas tuas collaborare, disponere, analysare et administrare cotidiana negotia",
+        "button": "Incipe"
+    },
+    "sectionManagement": {
+        "title": "Administratio Projectorum",
+        "desc": "Imagines, videos, PDF et audio files sustentantur. Create expressiones mathematicas et diagrammas directe ex app. Fac photos cum mobile app et serva eas in nota.",
+        "button": "Discere plus"
+    },
+    "sectionApps": {
+        "title": "Labora cum Tuis Applicatis Favoritis per whitepace",
+        "desc": "Whitepace cum tuo software favorito coniungit. Integra cum plus 1000+ apps per Zapier ut omnia instrumenta quae necesse sunt ad successum projecti tui habeas.",
+        "button": "Vide Integrationes"
+    },
+    "sectionCTA": {
+        "title": "Tenta Whitepace hodie",
+        "desc": "Incipe cum nostro libero probatione. Charta crediti requiritur.",
+        "button": "Incipe Liberum Probationem",
+        "link": "Magna turma? Contacta venditiones"
+    },
+    "sectionTogether": {
+        "title": "Labora simul",
+        "description": "Cum whitepace, notas tuas cum collegis compartire et in eis collaborare possis. Etiam notam in interrete publicare et URL cum aliis compartire possis.",
+        "button": "Tenta nunc →"
+    },
+    "sectionUse": {
+        "title": "Utere ut",
+        "titleExtension": "Extensio",
+        "description": "Customiza app cum plugins, custom themes et pluribus text editors (Rich Text or Markdown). Vel crea proprios scripts et plugins utendo Extension API.",
+        "button": "Incipe →"
+    },
+    "sectionCustomise": {
+        "title": "Customiza ad",
+        "titleNeeds": "tuas necessitates",
+        "description": "Customiza app cum plugins, custom themes et pluribus text editors (Rich Text or Markdown). Vel crea proprios scripts et plugins utendo Extension API.",
+        "button": "Incipe →"
+    },
+    "sectionPricings": {
+        "title": "Elige tuum",
+        "titlePlan": "planum",
+        "description": "Utrum vis te organizare, vitam personalem in via tenere, vel productivitatem in loco laboris augere, Evernote habet rectum planum pro te.",
+        "plans": {
+            "free": {
+                "name": "Liberum",
+                "price": "0",
+                "period": "per mensem",
+                "description": "Pro usu personali",
+                "features": [
+                    "10 notas per mensem",
+                    "Sync inter devices",
+                    "Basic themes"
+                ],
+                "button": "Incite libere"
+            },
+            "pro": {
+                "name": "Pro",
+                "price": "10",
+                "period": "per mensem",
+                "description": "Pro professionalibus",
+                "features": [
+                    "Infinitas notas",
+                    "Advanced themes",
+                    "Additional settings"
+                ],
+                "button": "Incite liberum periodum"
+            },
+            "business": {
+                "name": "Negotium",
+                "price": "20",
+                "period": "per mensem",
+                "description": "Pro turmis",
+                "features": [
+                    "Omnia functiones Pro",
+                    "Communia spatia laboris",
+                    "Administratio turmae"
+                ],
+                "button": "Contacta nos"
+            }
+        }
+    },
+    "sectionPrivacy": {
+        "title": "100% tua",
+        "titleData": "data",
+        "description": "App est open source et notas tuae salvantur in open formato, ita semper accessum ad eas habebis. Utitatur End-To-End Encryption (E2EE) ad notas tuas securandas et ad confirmandum nemo nisi tu ipse accessum ad eas habere possit.",
+        "button": "Discere plus →"
+    },
+    "footer": {
+        "nav": {
+            "product": {
+                "title": "Productum",
+                "items": [
+                    "Conspectus",
+                    "Pretia",
+                    "Fabulae clientium"
+                ]
+            },
+            "resources": {
+                "title": "Recursos",
+                "items": [
+                    "Blog",
+                    "Guides & tutorials",
+                    "Auxilium centrum"
+                ]
+            },
+            "company": {
+                "title": "Societas",
+                "items": [
+                    "De nobis",
+                    "Cursus",
+                    "Media kit"
+                ]
+            }
+        },
+        "desc": "whitepace creatus est pro novis modis quibus vivimus et laboramus. Nos facimus belle designata per orbem terrarum",
+        "cta": {
+            "title": "Tenta Whitepace hodie",
+            "desc": "Accipe 14 dies liberum probationem. Adde totam turmam tuam dum necessitates tuae crescunt.",
+            "button": "Incipe"
+        },
+        "copyright": "© 2024 Whitepace Inc. Omnia iura reservata.",
+        "links": {
+            "termsPrivacy": "Termini et confidentialitas",
+            "security": "Securitas",
+            "status": "Status"
+        }
+    },
+    "sectionEverywhere": {
+        "title": "Tuum labor, ubique",
+        "titleYouAre": "tu es",
+        "description": "Accede ad notas tuas ex computatore, telefono vel tabula synchronizando cum variis servitiis, includendo whitepace, Dropbox et OneDrive. App est disponibilis in Windows, macOS, Linux, Android et iOS. Terminal app etiam est disponibilis!",
+        "button": "Tenta Taskey →"
+    },
+    "sectionTestimonial": {
+        "title": "Quid",
+        "titleClients": "clientes",
+        "titleSay": "",
+        "testimonials": [
+            {
+                "name": "Oberon Shaw",
+                "role": "Caput Acquisitionis Talentorum, America Septentrionalis",
+                "text": "Taskkey designatus est ut instrumentum collaborationis pro negotiis quod est completa administratio projectorum solution.",
+                "location": "MCH"
+            },
+            {
+                "name": "Oberon Shaw",
+                "role": "Caput Acquisitionis Talentorum, America Septentrionalis",
+                "text": "Taskkey designatus est ut instrumentum collaborationis pro negotiis quod est completa administratio projectorum solution.",
+                "location": "MCH"
+            },
+            {
+                "name": "Oberon Shaw",
+                "role": "Caput Acquisitionis Talentorum, America Septentrionalis",
+                "text": "Taskkey designatus est ut instrumentum collaborationis pro negotiis quod est completa administratio projectorum solution.",
+                "location": "MCH"
+            }
+        ]
+    }
+}

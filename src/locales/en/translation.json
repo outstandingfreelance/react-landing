@@ -1,0 +1,188 @@
+{
+    "header": {
+        "nav": {
+            "products": "Products",
+            "solutions": "Solutions",
+            "resources": "Resources",
+            "pricing": "Pricing",
+            "login": "Login",
+            "tryFree": "Try Whitepace for free →"
+        }
+    },
+    "sectionHero": {
+        "title": "Get More Done with whitepace",
+        "desc": "Project management software that enables your teams to collaborate, plan, analyze and manage everyday tasks",
+        "button": "Get Started"
+    },
+    "sectionManagement": {
+        "title": "Project Management",
+        "desc": "Images, videos, PDFs and audio files are supported. Create math expressions and diagrams directly from the app. Take photos with the mobile app and save them to a note.",
+        "button": "Learn More"
+    },
+    "sectionApps": {
+        "title": "Work with Your Favorite Apps Using whitepace",
+        "desc": "Whitepace teams up with your favorite software. Integrate with over 1000+ apps with Zapier to have all the tools you need for your project success.",
+        "button": "View Integrations"
+    },
+    "sectionCTA": {
+        "title": "Try Whitepace today",
+        "desc": "Get started with our free trial. No credit card required.",
+        "button": "Start Free Trial",
+        "link": "On a big team? Contact sales"
+    },
+    "footer": {
+        "nav": {
+            "product": {
+                "title": "Product",
+                "items": [
+                    "Overview",
+                    "Pricing",
+                    "Customer stories"
+                ]
+            },
+            "resources": {
+                "title": "Resources",
+                "items": [
+                    "Blog",
+                    "Guides & tutorials",
+                    "Help center"
+                ]
+            },
+            "company": {
+                "title": "Company",
+                "items": [
+                    "About us",
+                    "Careers",
+                    "Media kit"
+                ]
+            }
+        },
+        "desc": "whitepace was created for the new ways we live and work. We make beautyfully designed around the world",
+        "cta": {
+            "title": "Try Whitepace today",
+            "desc": "Get 14 days free trial. Add your whole team as your needs grow.",
+            "button": "Get started"
+        },
+        "copyright": "© 2024 Whitepace Inc. All rights reserved.",
+        "links": {
+            "termsPrivacy": "Terms & privacy",
+            "security": "Security",
+            "status": "Status"
+        }
+    },
+    "sectionTogether": {
+        "title": "Work together",
+        "desc": "With whitepace, share your notes with your colleagues and collaborate on them. You can also publish a note to the internet and share the URL with others.",
+        "description": "With whitepace, share your notes with your colleagues and collaborate on them. You can also publish a note to the internet and share the URL with others.",
+        "button": "Try it now →"
+    },
+    "sectionUse": {
+        "title": "Use as",
+        "titleSpan": "Extension",
+        "titleExtension": "Extension",
+        "desc": "Customise the app with plugins, custom themes and multiple text editors (Rich Text or Markdown). Or create your own scripts and plugins using the Extension API.",
+        "description": "Customise the app with plugins, custom themes and multiple text editors (Rich Text or Markdown). Or create your own scripts and plugins using the Extension API.",
+        "button": "Let's Go →"
+    },
+    "sectionCustomise": {
+        "title": "Customise it to your",
+        "titleSpan": "needs",
+        "titleNeeds": "needs",
+        "desc": "Customise the app with plugins, custom themes and multiple text editors (Rich Text or Markdown). Or create your own scripts and plugins using the Extension API.",
+        "description": "Customise the app with plugins, custom themes and multiple text editors (Rich Text or Markdown). Or create your own scripts and plugins using the Extension API.",
+        "button": "Let's Go →"
+    },
+    "sectionPricings": {
+        "title": "Choose Your",
+        "titleSpan": "Plan",
+        "titlePlan": "Plan",
+        "desc": "Whether you want to get organized, keep your personal life on track, or boost workplace productivity, Evernote has the right plan for you.",
+        "description": "Whether you want to get organized, keep your personal life on track, or boost workplace productivity, Evernote has the right plan for you.",
+        "plans": {
+            "free": {
+                "name": "Free",
+                "price": "0",
+                "period": "per month",
+                "description": "Capture ideas and find them quickly",
+                "features": [
+                    "Sync unlimited devices",
+                    "10 GB monthly uploads",
+                    "200 MB max. note size",
+                    "Customize Home dashboard and access extra widgets",
+                    "Connect primary Google Calendar account",
+                    "Add due dates, reminders, and notifications to your tasks"
+                ],
+                "button": "Get Started"
+            },
+            "pro": {
+                "name": "Personal",
+                "price": "10",
+                "period": "per month",
+                "description": "Keep home and family on track",
+                "features": [
+                    "Sync unlimited devices",
+                    "10 GB monthly uploads",
+                    "200 MB max. note size",
+                    "Customize Home dashboard and access extra widgets",
+                    "Connect primary Google Calendar account",
+                    "Add due dates, reminders, and notifications to your tasks"
+                ],
+                "button": "Get Started"
+            },
+            "business": {
+                "name": "Organization",
+                "price": "20",
+                "period": "per month",
+                "description": "Capture ideas and find them quickly",
+                "features": [
+                    "Sync unlimited devices",
+                    "10 GB monthly uploads",
+                    "200 MB max. note size",
+                    "Customize Home dashboard and access extra widgets",
+                    "Connect primary Google Calendar account",
+                    "Add due dates, reminders, and notifications to your tasks"
+                ],
+                "button": "Get Started"
+            }
+        }
+    },
+    "sectionPrivacy": {
+        "title": "100%",
+        "titleSpan": "your data",
+        "titleData": "your data",
+        "desc": "The app is open source and your notes are saved to an open format, so you'll always have access to them. Uses End-To-End Encryption (E2EE) to secure your notes and ensure no-one but yourself can access them.",
+        "description": "The app is open source and your notes are saved to an open format, so you'll always have access to them. Uses End-To-End Encryption (E2EE) to secure your notes and ensure no-one but yourself can access them.",
+        "button": "Read more →"
+    },
+    "sectionEverywhere": {
+        "title": "Your work, everywhere",
+        "titleYouAre": "you are",
+        "description": "Access your notes from your computer, phone or tablet by synchronising with various services, including whitepace, Dropbox and OneDrive. The app is available on Windows, macOS, Linux, Android and iOS. A terminal app is also available!",
+        "button": "Try Taskey →"
+    },
+    "sectionTestimonial": {
+        "title": "What Our",
+        "titleClients": "Clients",
+        "titleSay": "Say",
+        "testimonials": [
+            {
+                "name": "Oberon Shaw",
+                "role": "Head of Talent Acquisition, North America",
+                "text": "Taskkey is designed as a collaboration tool for businesses that is a full project management solution.",
+                "location": "MCH"
+            },
+            {
+                "name": "Oberon Shaw",
+                "role": "Head of Talent Acquisition, North America",
+                "text": "Taskkey is designed as a collaboration tool for businesses that is a full project management solution.",
+                "location": "MCH"
+            },
+            {
+                "name": "Oberon Shaw",
+                "role": "Head of Talent Acquisition, North America",
+                "text": "Taskkey is designed as a collaboration tool for businesses that is a full project management solution.",
+                "location": "MCH"
+            }
+        ]
+    }
+}

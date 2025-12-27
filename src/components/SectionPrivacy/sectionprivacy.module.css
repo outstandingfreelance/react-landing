@@ -1,0 +1,21 @@
+@media (min-width: 320px) and (max-width: 767.98px) {
+    .section {
+        padding: 342.6px 16px 80px 16px;
+        min-height: 790px;
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: center;
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position-y: 80px;
+    }
+    .section * {
+        text-align: center;
+        color: var(--custom-black)
+    }
+}
+
+.section {
+    background-image: url("/src/assets/img/privacy.svg");
+}

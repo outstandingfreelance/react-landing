@@ -1,0 +1,155 @@
+@media (min-width: 320px) and (max-width: 767.98px) {
+    .nav {
+        max-width: 100%;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: flex-start;
+    }
+
+    nav * {
+        flex-shrink: 0;
+    }
+
+    .links-container {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        width: calc(100% + 32px);
+        flex-shrink: 0;
+        margin-left: -16px;
+        margin-top: 16px;
+        box-sizing: border-box;
+        padding-right: 16px;
+    }
+
+    .links-list {
+        left: 0;
+        bottom: 0;
+        right: 0;
+        height: 224px;
+        width: calc(100% - 40px);
+    }
+
+    .links-item {
+        height: 56px;
+        width: calc(100% - 40px);
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .links-container,
+    .links-list,
+    .links-item {
+        background-color: var(--secondary-500);
+        z-index: 2;
+    }
+
+
+    ul.buttons-list {
+        display: none;
+    }
+
+    .buttons-item {}
+
+
+    .burger {
+        min-width: 42px;
+        min-height: 24px;
+        max-width: 42px;
+        max-height: 24px;
+        align-self: center;
+        padding: 0;
+        display: initial;
+    }
+
+    .logo {
+        margin-right: 112px;
+    }
+
+    .burger-close {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+div.links-container {
+    background-color: var(--secondary-500);
+
+}
+
+.links-list {}
+
+.links-list-1152px {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 476px;
+    height: 23px;
+    margin-right: 75px;
+}
+
+.nav-1152px {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.links-item {}
+
+.buttons-list {
+    min-width: 377px;
+    height: 60px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.buttons-item {
+    background: var(--primary-500);
+    border-radius: 8px;
+}
+
+
+
+.burger {
+    background: url("/src/assets/img/burger.svg");
+    background-repeat: no-repeat;
+    background-size: contain;
+    border: none;
+}
+
+.burger-close {
+    background-color: transparent;
+    color: var(--custom-black);
+    border: none;
+    font-size: 40px;
+    line-height: 1px;
+}
+
+.burger-close::after {
+    position: relative;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    content: "✕";
+    color: var(--custom-white);
+}
+
+.burger-inactive {
+    display: none;
+}
+
+.logo {}
+
+.yellow-button {
+    background-color: var(--custom-yellow);
+    border-radius: 8px;
+    color: var(--custom-black)
+}

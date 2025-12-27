@@ -1,0 +1,22 @@
+
+.emphesised {
+    background: url("/src/assets/img/Emphesise.svg") no-repeat;
+    
+}
+
+@media (min-width: 320px) and (max-width: 767.98px) {
+    .title {
+        font-weight: 700;
+        font-size: 36px;
+        margin-bottom: 24px;
+    }
+    
+    .emphesised {
+        padding-bottom: 30px;
+        margin-bottom: -30px;
+        background-position: 30px;
+        background-size: 120px 300px;
+    }
+}
+
+.title {}

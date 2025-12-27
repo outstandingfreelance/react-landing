@@ -1,0 +1,14 @@
+@media (min-width: 320px) and (max-width: 767.98px) {
+    .header {
+    padding: 16px;
+    height: 56px;
+    }
+}
+
+.header {
+    background-color: var(--secondary-500);
+}
+
+.header * {
+    color: var(--custom-white);
+}

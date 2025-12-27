@@ -1,0 +1,23 @@
+@media (min-width: 320px) and (max-width: 767.98px) {
+    .title {
+        font-weight: 700;
+        font-size: 36px;
+        margin-bottom: 24px;
+        line-height: 34px;
+    }
+    
+    .emphesised {
+        background-size: cover;
+        background-position-y: 20px;
+        padding-bottom: 20px;
+        min-width: 100%;
+    }
+}
+
+.title {}
+
+.emphesised {
+    background-image: url("/src/assets/img/emphesise-blue.svg");
+    background-repeat: no-repeat;
+    line-height: 34px;
+}

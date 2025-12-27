@@ -1,0 +1,13 @@
+@media (min-width: 320px) and (max-width: 767.98px) {
+    .desc {
+        margin-bottom: 60px;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 128%;
+        
+    }
+}
+
+.desc {
+
+}

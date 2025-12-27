@@ -1,0 +1,70 @@
+@media (min-width: 320px) and (max-width: 767.98px) {
+    .language-select {
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 30px;
+        margin-bottom: 20px;
+    }
+
+    .links-container {
+        margin-bottom: 20px;
+        padding-bottom: 20px;
+    }
+
+    .socials {
+        height: 16.68px;
+        min-width: 105px;
+    }
+
+    .links {
+        margin-bottom: 20px;
+    }
+
+    .links-item:not(:last-child) {
+        margin-bottom: 20px;
+    }
+
+    .links-item {}
+
+
+}
+
+.links-container {}
+
+.language-select {
+    background-color: transparent;
+}
+
+.socials {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.socials-item:hover,
+.socials-item:active,
+.socials-item:focus {
+    color: var(--custom-yellow);
+    transition: var(--transition);
+}
+
+.socials-item:not(:last-child) {
+
+    margin-right: 32px;
+}
+
+.links-item:hover,
+.links-item:active,
+.links-item:focus {
+    transition: var(--transition);
+    color: var(--custom-yellow);
+}
+
+.socials-icon:hover path,
+.socials-icon:hover path,
+.socials-icon:hover path {
+    fill: var(--custom-yellow);
+    transition: var(--transition);
+    color: var(--custom-yellow);
+}

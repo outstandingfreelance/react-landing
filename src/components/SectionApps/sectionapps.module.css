@@ -1,0 +1,28 @@
+@media (min-width: 320px) and (max-width: 767.98px) {
+    .section {
+        padding: 412px 16px 80px 16px;
+        min-height: 972px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position-y: 80px;
+        background: var(--secondary-500);
+    }
+
+    .section * {
+        text-align: center;
+        color:var(--custom-white)
+    }
+}
+
+.section {
+     
+    background-color: var(--secondary-500);
+    background-image: url("/src/assets/img/sponsors-waves.svg"), url("/src/assets/img/sponsors-apps.svg");
+    background-repeat: no-repeat;
+    background-position-y: 80px;
+    background-position-x: 16px;
+}

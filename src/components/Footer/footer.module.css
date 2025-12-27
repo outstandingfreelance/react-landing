@@ -1,0 +1,19 @@
+@media (min-width: 320px) and (max-width: 767.98px) {
+ .footer{
+     padding: 140px 59.5px 32px;
+     min-height: 1706px;
+   flex-direction: column;
+   justify-content: flex-start;
+   align-items: center;
+ }   
+}
+
+.footer * {
+  text-align: center;
+  color: var(--custom-white); 
+}
+
+.footer {
+    background: var(--secondary-500);
+    display: flex;
+}

@@ -1,0 +1,22 @@
+@media (min-width: 320px) and (max-width: 767.98px) {
+    .section{
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        padding-top: 100px;
+        min-height: 667px;
+        /* background-position: 0px 2116px; */
+        background: url("/src/assets/img/Together.svg") no-repeat cover;
+        background-position-y: 1000px;
+    }
+}
+
+.section{
+     
+}
+
+.section *{
+    text-align: center;
+    color: var(--custom-black);
+}

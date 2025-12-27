@@ -1,0 +1,220 @@
+@media (min-width: 320px) and (max-width: 767.98px) {
+
+    /* REGULAR CARD STYLES START */
+    .card {
+        width: 288px;
+        padding: 20px;
+        min-height: 458px;
+    }
+
+    .testimonial-person {
+        width: 248px;
+        height: 186px;
+
+    }
+
+    .avatar {
+        width: 65px;
+        height: 65px;
+        margin-bottom: 24px;
+        border-radius: 50%;
+    }
+
+    .name,
+    .name>* {
+        width: 248px;
+        font-weight: 700;
+        font-size: 18px;
+        line-height: 22px;
+        margin-bottom: 15px;
+    }
+
+    .role {
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 30px;
+    }
+
+    .text {
+        background-size: 56px 40px;
+        border-bottom: 1px solid var(--custom-white);
+        padding: 72px 0px 40px;
+        width: 248px;
+        min-height: 192px;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 20px;
+        margin-bottom: 40px;
+
+    }
+
+    .rating {
+        display: none;
+    }
+}
+
+/* REGULAR CARD STYLES END */
+
+/* SPECIAL CARD STYLES START*/
+.card-special {
+    width: 288px;
+    padding: 20px;
+    min-height: 458px;
+}
+
+.testimonial-person-special {
+    width: 248px;
+    height: 186px;
+
+}
+
+.avatar-special {
+    width: 65px;
+    height: 65px;
+    margin-bottom: 24px;
+    border-radius: 50%;
+}
+
+.name-special,
+.name-special>* {
+    width: 248px;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 22px;
+    margin-bottom: 15px;
+}
+
+.role-special {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 30px;
+}
+
+.text-special {
+    background-size: 56px 40px;
+    border-bottom: 1px solid var(--custom-black);
+    padding: 72px 0px 40px;
+    width: 248px;
+    min-height: 192px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    margin-bottom: 40px;
+}
+
+.rating-special {
+    display: none;
+}
+
+/* SPECIAL CARD STYLES END*/
+
+
+
+/* REGULAR CARD STYLES START*/
+.card {
+    box-sizing: border-box;
+    border-radius: 10px;
+    background: var(--primary-500);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card * {
+    text-align: left;
+}
+.card ,
+.card * {
+    box-sizing: border-box;
+
+}
+    
+.testimonial-person {
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: start;
+    flex-wrap: nowrap;
+}
+
+.avatar {
+    background-repeat: no-repeat;
+    border-bottom: 1px solid var(--custom-black);
+}
+
+.name,
+.name>* {
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 28px;
+}
+
+.role {
+    color: var(--custom-white)
+}
+
+.text {
+    background-image: url("/src/assets/img/quote-white.svg");
+    background-position: 0 0;
+    background-repeat: no-repeat;
+}
+
+.rating {}
+
+/* REGULAR CARD STYLES END*/
+
+
+
+/* SPECIAL CARD STYLES START*/
+.card-special {
+    border-radius: 10px;
+    background: var(--custom-white);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card-special * {
+    text-align: left;
+}
+
+.card-special,
+.card-special * {
+    box-sizing: border-box;
+}
+
+.testimonial-person-special {
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: start;
+    flex-wrap: nowrap;
+}
+
+.avatar-special {
+    background-repeat: no-repeat;
+    border-bottom: 1px solid var(--custom-black);
+}
+
+.name-special,
+.name-special>* {
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 28px;
+}
+
+.role-special {}
+
+.text-special {
+    background-image: url("/src/assets/img/quote-blue.svg");
+    background-position: 0 0;
+    background-repeat: no-repeat;
+}
+
+.rating-special {}
+
+/* SPECIAL CARD STYLES END*/
+
+

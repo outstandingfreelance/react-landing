@@ -1,0 +1,20 @@
+@media (min-width: 320px) and (max-width: 767.98px) {
+    .section {
+        padding: 80px 16px 0;
+        min-height: 539px;
+        box-sizing: border-box;
+        background: url("/src/assets/img/management.svg") no-repeat;
+        background-position: -38px 39.98px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+    }
+}
+
+.section {}
+
+.section * {
+    text-align: center;
+    color: var(--custom-black);
+}

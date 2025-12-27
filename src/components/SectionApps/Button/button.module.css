@@ -1,0 +1,16 @@
+@media (min-width: 320px) and (max-width: 767.98px) {
+    .button {
+        padding: 20px 40px;
+        width: 193px;
+        height: 70px;
+        font-weight: 400;
+        font-size: 18px;
+    }
+}
+
+.button {
+    border-radius: 8px;
+    background: var(--primary-500);
+    color: var(--custom-white);
+    border: none;
+}
